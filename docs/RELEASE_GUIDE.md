@@ -58,3 +58,7 @@ A primeira correção mantém versionName 1.0.0 e aumenta versionCode para 2. Ex
 Após o build assinado, dist/latest.json estará pronto. Para ativar atualizações para quem instalar este build ou posterior, hospede esse JSON em https://solskedelabs.com.br/baixols/releases/latest.json e o APK universal na apkUrl indicada. Publique APK antes do manifesto, preserve assinatura e aumente versionCode a cada release. Use cache curto/no-cache para latest.json. O primeiro APK (code 1), que não consultava o canal, precisa receber esta correção uma vez manualmente. Este build e os seguintes conseguem consultar atualizações futuras sem reinstalação prévia.
 
 O fluxo informa atualização e abre o navegador para baixar. O usuário abre o APK baixado e confirma Atualizar no Android. O app não força instalação ao terminar download do navegador. Manifestos UTF-8 com BOM do Windows PowerShell são aceitos. JSON contém SHA-256 para distribuição, mas o navegador não faz a verificação desse hash pelo app.
+
+## Publicação oficial automatizada
+
+Depois de gerar e assinar o release, faça commit das alterações correspondentes e execute `./scripts/Publish-BaiXols.ps1`. O script valida hash, tamanho e certificado, envia o código e publica APK e manifesto juntos em um release. O site sincroniza novos releases estáveis por GitHub Actions e o push dispara o deploy Vercel. A chave permanece local. O versionCode deve aumentar. O código 3 já está publicado.
