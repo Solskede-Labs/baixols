@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">BaiXols</string>
+    <string name="app_slogan">Baixou, salvou.</string>
+    <string name="share_target_label">Baixar com BaiXols</string>
+    <string name="notification_channel_downloads_name">Downloads</string>
+    <string name="notification_channel_downloads_desc">Progresso e conclusão dos downloads de mídia</string>
+    <string name="nav_home">Início</string>
+    <string name="nav_downloads">Downloads</string>
+    <string name="nav_library">Biblioteca</string>
+    <string name="nav_settings">Configurações</string>
+</resources>

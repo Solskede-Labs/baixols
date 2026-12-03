@@ -1,0 +1,48 @@
+# Gradle & Android Studio
+.gradle/
+build/
+*/build/
+local.properties
+*.iml
+.idea/
+captures/
+.cxx/
+.kotlin/
+
+# Keystores & secrets (never commit signing credentials)
+*.jks
+*.keystore
+*.p12
+keystore.properties
+release.properties
+secrets.properties
+.env
+.env.*
+
+# Build outputs & diagnostics
+*.apk
+*.aab
+*.ap_
+dist/*.apk
+dist/*.aab
+!dist/RELEASE_NOTES.md
+!dist/SHA256SUMS.txt
+evidence/*.log
+evidence/*.tmp
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+
+# Local tooling dependencies
+.tools/
+
+# Local QR generation dependencies
+.tools/
+
+# Local QR tooling
+.tools/
+__pycache__/
