@@ -35,8 +35,8 @@ jobs:
 
       - name: Secret and cleartext safety check
         run: |
-          ! grep -rn "cleartextTrafficPermitted=\"true\"" app/src/main/
-          ! grep -rnE "keystorePassword\s*=|keyPassword\s*=" app/build.gradle.kts
+          if grep -rn 'cleartextTrafficPermitted="true"' app/src/main/; then exit 1; fi
+          if grep -nE '(storePassword|keyPassword)[[:space:]]*=[[:space:]]*"[^"[:space:]]+"' app/build.gradle.kts; then exit 1; fi
 
       - name: Upload test reports and APK artifact
         if: always()
